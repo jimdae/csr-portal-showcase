@@ -2,7 +2,7 @@
 
 그룹사 개발 의뢰(CSR)의 접수부터 완료까지를 처리하는 업무 포털입니다. 요청자가 의뢰를 접수하면 관리자가 담당자를 배정하고, 개발담당자가 답변과 진행 상태를 기록합니다. 요청자는 완료 결과를 평가하거나 같은 접수번호로 보완을 요청할 수 있습니다. 의뢰서 작성을 돕기 위해 자연어로 쓴 요청을 표준 의뢰서 초안으로 정리해 주는 보조 기능도 있습니다.
 
-사내 공모전 출품작으로 직접 설계·개발했으며, 본부 대표 작품으로 선정됐습니다. 이 저장소는 개인이 정리한 시연용 사본이며, 화면과 예시 데이터의 인물·조직·업무는 가상입니다.
+개인이 만든 업무 포털의 시연용 사본이며, 화면과 예시 데이터의 인물·조직·업무는 가상입니다.
 
 > This repository is a standalone source snapshot for portfolio review. It uses a fresh local database and starts with a mock AI provider; a Gemini API key is optional.
 
